@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convite 15 anos da Bia</title>
+<meta name="claude:search" content="Convite digital animado de aniversário de 15 anos, com flores em aquarela azuis e laranjas e selo de cera. A pessoa toca no selo, o papel se abre, as flores desabrocham e toca uma música de caixinha de música. Mostra as datas dos dois dias, contagem regressiva, botão de localização e botão de confirmar presença.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#13206b;--sky:#4f86d9;--orange:#e07a2e}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#ece8e1 url(assets/paper.jpg) center/cover;font-family:'Cormorant Garamond',Georgia,serif;color:var(--navy)}
+#wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:450px;height:800px;flex:none;overflow:hidden;background:#f1eee8 url(assets/paper.jpg) center/cover;transform-origin:center;box-shadow:0 0 40px rgba(0,0,0,.12)}
+.abs{position:absolute}
+img{display:block}
+button{font:inherit;-webkit-tap-highlight-color:transparent}
+@keyframes bloom{0%{transform:scale(0) rotate(-40deg);opacity:0}70%{transform:scale(1.08) rotate(4deg);opacity:1}100%{transform:none;opacity:1}}
+@keyframes sway{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-120px) scale(1.4);opacity:0}60%{transform:translateY(8px) scale(.97);opacity:1}100%{transform:none;opacity:1}}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -20% 0 0)}}
+@keyframes fall{0%{transform:translateY(-40px) rotate(0);opacity:0}10%{opacity:.9}100%{transform:translate(60px,860px) rotate(540deg);opacity:0}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{0%{transform:scale(1);opacity:1}100%{transform:scale(2.2);opacity:0}}
+@keyframes swing{0%,100%{transform:rotate(5deg)}50%{transform:rotate(1deg)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#inv{position:absolute;inset:0;visibility:hidden}
+.open #inv{visibility:visible}
+.fl{position:absolute;animation:bloom 1s cubic-bezier(.3,1.4,.5,1) both}
+.fl img{width:100%;animation:sway 5s ease-in-out infinite}
+.in{animation:up .8s ease-out both}
+.date{flex:1;border-top:2px solid var(--navy);border-bottom:2px solid var(--navy);padding:7px 0;text-align:center;font-size:20px;font-weight:700;letter-spacing:1px;white-space:nowrap}
+.cd{display:flex;justify-content:center;gap:10px;margin-top:8px}
+.cd div{width:66px;padding:6px 0;border-radius:12px;background:var(--navy);color:#fff;box-shadow:0 4px 10px rgba(19,32,107,.25)}
+.cd b{display:block;font-family:'Playfair Display',serif;font-size:26px;line-height:1.1}
+.cd span{font-size:13px;font-weight:600;letter-spacing:1px}
+.pill{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 18px 4px 4px;border-radius:999px;color:#fff;text-decoration:none;font-size:18px;font-weight:700}
+.pill i{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.round{position:absolute;top:10px;z-index:30;width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.85);color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.petal{position:absolute;top:0;border-radius:70% 0 70% 0;opacity:0;z-index:3;pointer-events:none}
+.flap{position:absolute;top:0;bottom:0;width:50%;z-index:20;background:#f1eee8 url(assets/paper.jpg) center/cover;transition:transform 1.1s cubic-bezier(.7,0,.3,1)}
+.open #fl{transform:translateX(-102%)}.open #fr{transform:translateX(102%)}
+#cover{position:absolute;inset:0;z-index:22;transition:opacity .4s}
+.open #cover{opacity:0;pointer-events:none}
+</style>
+<div id="wrap"><div id="stage">
+
+<div id="inv">
+  <div id="petals"></div>
+  <div class="fl" style="left:-40px;top:-55px;width:190px;animation-delay:1.1s"><img src="assets/f20.webp" alt=""></div>
+  <div class="fl" style="left:105px;top:-70px;width:210px;animation-delay:1.3s;z-index:2"><img src="assets/f22.webp" alt=""></div>
+  <div class="fl" style="right:-45px;top:-50px;width:200px;animation-delay:1.5s"><img src="assets/f24.webp" alt=""></div>
+
+  <div class="abs anim" style="left:0;right:0;top:118px;text-align:center;animation:drop 1s cubic-bezier(.3,1.3,.5,1) 1.7s both">
+    <div style="font-family:'Playfair Display',serif;font-weight:900;font-size:168px;line-height:1;letter-spacing:-4px">15</div>
+  </div>
+  <div class="abs anim" style="left:0;right:0;top:218px;text-align:center;animation:write 1.6s ease-in-out 2.3s both">
+    <div style="font-family:'Great Vibes',cursive;font-size:92px;line-height:1.1;color:var(--sky);transform:rotate(-6deg)">Beatriz</div>
+  </div>
+
+  <div class="abs in" style="left:24px;right:24px;top:354px;display:flex;align-items:center;gap:10px;animation-delay:3.3s">
+    <div class="date">SÁB E DOM</div>
+    <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:38px;line-height:1;white-space:nowrap">09 <span style="font-family:'Great Vibes',cursive;font-weight:400;color:var(--sky)">&amp;</span> 10</div>
+    <div class="date">JANEIRO</div>
+  </div>
+  <div class="abs in" style="left:0;right:0;top:412px;display:flex;justify-content:center;align-items:baseline;gap:12px;font-family:'Playfair Display',serif;font-weight:700;font-size:22px;animation-delay:3.5s"><span>Sábado às 19h</span><span style="font-family:'Great Vibes',cursive;font-weight:400;font-size:26px;color:var(--sky)">&amp;</span><span>Domingo às 12h</span></div>
+
+  <div class="abs in" style="left:30px;right:30px;top:462px;text-align:center;animation-delay:3.8s">
+    <div style="font-size:15px;font-weight:700;letter-spacing:3px;color:var(--orange)">CONTAGEM REGRESSIVA</div>
+    <div class="cd" id="cd"><div><b id="cdD">--</b><span>DIAS</span></div><div><b id="cdH">--</b><span>HORAS</span></div><div><b id="cdM">--</b><span>MIN</span></div><div><b id="cdS">--</b><span>SEG</span></div></div>
+    <div id="today" style="display:none;margin-top:8px;font-family:'Great Vibes',cursive;font-size:44px;color:var(--sky)">É hoje!</div>
+  </div>
+
+  <div class="abs in" style="left:26px;top:556px;width:230px;display:flex;flex-direction:column;gap:10px;animation-delay:4.1s;z-index:5">
+    <a class="pill" href="https://maps.apple/p/0ieEVTY_7BqzG8" target="_blank" rel="noopener" style="background:var(--navy);box-shadow:0 6px 14px rgba(19,32,107,.3)">
+      <i style="background:var(--sky);animation:bounce 1.4s ease-in-out infinite"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i>
+      Ver localização
+    </a>
+    <a class="pill" href="https://wa.me/5519997624577?text=Ol%C3%A1%21%20Quero%20confirmar%20minha%20presen%C3%A7a%20nos%2015%20anos%20da%20Beatriz%2C%20dias%2009%20e%2010%20de%20janeiro." target="_blank" rel="noopener" style="background:var(--orange);box-shadow:0 6px 14px rgba(224,122,46,.35)">
+      <i style="background:#fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e07a2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5l2.3 2.3 4.7-4.6"/></svg></i>
+      Confirmar presença
+    </a>
+    <div style="font-size:17px;font-weight:700;padding-left:14px;margin-top:-4px">Confirme até dia 23</div>
+  </div>
+
+  <div class="abs in" style="right:18px;top:564px;animation-delay:4.4s;z-index:4">
+    <div style="transform-origin:50% 0;animation:swing 4s ease-in-out infinite">
+      <div style="width:156px;padding:10px 10px 34px;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.22);position:relative">
+        <div style="position:absolute;top:-12px;left:50px;width:60px;height:22px;background:rgba(79,134,217,.55);transform:rotate(-4deg)"></div>
+        <img src="assets/f16.webp" alt="Beatriz pequena com um pirulito" style="width:136px;height:190px;object-fit:cover;object-position:top">
+        <div style="position:absolute;bottom:4px;left:0;right:0;text-align:center;font-family:'Great Vibes',cursive;font-size:24px;color:var(--sky)">Bia</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fl" style="left:-55px;bottom:-62px;width:175px;animation-delay:1.9s;z-index:6"><img src="assets/f12.webp" alt=""></div>
+  <div class="fl" style="left:110px;bottom:-50px;width:140px;animation-delay:2.1s;z-index:7"><img src="assets/f10.webp" alt=""></div>
+  <div class="fl" style="left:215px;bottom:-60px;width:150px;animation-delay:2.3s;z-index:8"><img src="assets/f5.webp" alt=""></div>
+
+  <button class="round in" id="snd" type="button" aria-label="Desligar a música" style="left:10px;animation-delay:1.5s"></button>
+  <button class="round in" id="again" type="button" aria-label="Fechar e ver a abertura de novo" style="right:10px;animation-delay:5s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
+
+  <div class="abs anim" aria-hidden="true" style="left:165px;top:340px;width:120px;z-index:25;pointer-events:none;animation:pop .9s ease-out both"><img src="assets/f3.webp" alt="" style="width:100%"></div>
+</div>
+
+<div class="flap" id="fl" style="left:0;box-shadow:6px 0 14px rgba(0,0,0,.14)">
+  <div class="abs" style="left:-30px;bottom:-40px;width:200px;animation:sway 6s ease-in-out infinite"><img src="assets/f7.webp" alt="" style="width:100%"></div>
+  <div class="abs" style="left:30px;bottom:-70px;width:160px"><img src="assets/f5.webp" alt="" style="width:100%"></div>
+</div>
+<div class="flap" id="fr" style="right:0;box-shadow:-2px 0 6px rgba(0,0,0,.08)"></div>
+
+<div id="cover">
+  <div class="abs" style="left:0;right:0;top:150px;text-align:center">
+    <div style="font-size:18px;font-weight:600;letter-spacing:6px;color:var(--sky)">VOCÊ FOI CONVIDADO</div>
+    <div style="font-family:'Great Vibes',cursive;font-size:46px;margin-top:4px">para os 15 anos</div>
+  </div>
+  <button id="seal" type="button" aria-label="Toque para abrir o convite" style="position:absolute;left:115px;top:290px;width:220px;height:220px;border:none;background:transparent;padding:0;cursor:pointer">
+    <svg viewBox="0 0 220 220" width="220" height="220" aria-hidden="true" style="position:absolute;inset:0;animation:spin 18s linear infinite">
+      <defs><path id="ring" d="M110,110 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs>
+      <text font-family="Cormorant Garamond, serif" font-size="17" font-weight="600" letter-spacing="4" fill="#6b6457"><textPath href="#ring">TOQUE PARA ABRIR • TOQUE PARA ABRIR • </textPath></text>
+    </svg>
+    <img src="assets/f3.webp" alt="" style="position:absolute;left:50px;top:50px;width:120px;animation:pulse 1.8s ease-in-out infinite;filter:drop-shadow(0 6px 10px rgba(19,32,107,.35))">
+  </button>
+</div>
+
+</div></div>
+<audio id="music" src="assets/musica.mp3" loop preload="auto"></audio>
+
+<script>
+{
+  const stage = document.getElementById('stage');
+  const music = document.getElementById('music');
+  const btn = () => document.getElementById('snd');
+  const icOn = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  const icOff = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M22 9l-6 6"/><path d="M16 9l6 6"/></svg>';
+
+  const fit = () => {
+    const s = Math.min(innerWidth / 450, innerHeight / 800);
+    stage.style.transform = 'scale(' + s + ')';
+  };
+  addEventListener('resize', fit); fit();
+
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+
+  const setIcon = () => {
+    const on = !music.paused;
+    const snd = btn();
+    btn().innerHTML = on ? icOn : icOff;
+    btn().setAttribute('aria-label', on ? 'Desligar a música' : 'Ligar a música');
+  };
+  const play = () => {
+    music.volume = 0.8;
+    const p = music.play();
+    if (p && p.then) p.then(setIcon).catch(setIcon); else setIcon();
+  };
+  music.addEventListener('play', setIcon);
+  music.addEventListener('pause', setIcon);
+
+  document.getElementById('seal').addEventListener('click', () => {
+    play();
+    const inv = document.getElementById('inv');
+    inv.replaceWith(inv.cloneNode(true));
+    document.body.classList.add('open');
+  });
+  stage.addEventListener('click', (e) => {
+    if (e.target.closest('#again')) { music.pause(); music.currentTime = 0; document.body.classList.remove('open'); }
+    else if (e.target.closest('#snd')) { if (music.paused) play(); else music.pause(); }
+  });
+  setIcon();
+
+  const colors = ['#f08a3c', '#4f86d9', '#f4b183', '#9cc0f0', '#e8662a'];
+  document.getElementById('petals').innerHTML = Array.from({ length: 14 }, (_, i) => {
+    const size = 10 + ((i * 7) % 10);
+    return '<div class="petal" style="left:' + ((i * 37) % 440) + 'px;width:' + size + 'px;height:' + Math.round(size * 0.65) + 'px;background:' + colors[i % 5] + ';animation:fall ' + (7 + (i % 5)) + 's linear ' + (2 + i * 0.7) + 's infinite"></div>';
+  }).join('');
+
+  const target = new Date('2027-01-09T19:00:00-03:00').getTime();
+  const pad = (n) => String(n).padStart(2, '0');
+  const tick = () => {
+    const d = Math.max(0, target - Date.now());
+    if (d === 0) { document.getElementById('cd').style.display = 'none'; document.getElementById('today').style.display = 'block'; return; }
+    document.getElementById('cdD').textContent = Math.floor(d / 86400000);
+    document.getElementById('cdH').textContent = pad(Math.floor(d / 3600000) % 24);
+    document.getElementById('cdM').textContent = pad(Math.floor(d / 60000) % 60);
+    document.getElementById('cdS').textContent = pad(Math.floor(d / 1000) % 60);
+  };
+  tick(); setInterval(tick, 1000);
+}
+</script>
+</body>
+</html>
